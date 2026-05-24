@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-background: #0b1326;
+  --color-foreground: #dae2fd;
+  
+  --color-primary: #bdc2ff;
+  --color-primary-container: #3e52ff;
+  --color-on-primary: #00149e;
+  
+  --color-secondary: #ddb7ff;
+  --color-secondary-container: #6f00be;
+  --color-on-secondary: #490080;
+  
+  --color-surface: #0b1326;
+  --color-surface-container: #171f33;
+  --color-surface-container-high: #222a3d;
+  --color-surface-container-highest: #2d3449;
+  --color-surface-container-low: #131b2e;
+  --color-surface-container-lowest: #060e20;
+  
+  --color-outline: #8f8fa2;
+  --color-outline-variant: #444656;
+
+  /* Fonts */
+  --font-hanken: "Hanken Grotesk", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  --font-geist: "Geist", sans-serif;
+
+  /* Spacing */
+  --spacing-sidebar: 280px;
+  --spacing-gutter: 24px;
+  --spacing-stack-sm: 8px;
+  --spacing-stack-md: 16px;
+  --spacing-stack-lg: 32px;
+}
+
+:root {
+  --background: #0b1326;
+  --foreground: #dae2fd;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-hanken);
+}
+
+.label {
+  font-family: var(--font-geist);
+}
+
+/* Layout utilities */
+.ml-sidebar {
+  margin-left: var(--spacing-sidebar);
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(30, 41, 59, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
